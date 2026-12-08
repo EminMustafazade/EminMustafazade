@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Emin Mustafazade, Cloud and DevOps Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Emin Mustafazade, Senior Cloud and DevOps Engineer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0a1a33"/>
@@ -62,6 +62,6 @@
   <!-- text -->
   <text class="t mono" x="64" y="82" font-size="15" fill-opacity="0.75">$ az account show --query user.name</text>
   <text class="t" x="64" y="140" font-size="52" font-weight="700">Emin Mustafazade</text>
-  <text class="t" x="64" y="182" font-size="22" fill-opacity="0.92">Cloud &amp; DevOps Engineer</text>
+  <text class="t" x="64" y="182" font-size="22" fill-opacity="0.92">Senior Cloud &amp; DevOps Engineer</text>
   <text class="t mono" x="64" y="222" font-size="15" fill-opacity="0.7">Azure  /  Terraform  /  Automation  /  AI for Ops  /  Toronto</text>
 </svg>

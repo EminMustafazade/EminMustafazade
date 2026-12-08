@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Emin Mustafazade, Cloud and DevOps Engineer" width="100%">
+  <img src="assets/banner.svg" alt="Emin Mustafazade, Senior Cloud and DevOps Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -14,9 +14,12 @@
 
 ## Hey, I'm Emin
 
-Cloud & DevOps engineer in Toronto, mostly on Azure. I've always learned by building, and most of it lived in private repos and notebooks. I'm finally putting my small projects out in public, one every few days, each with real infrastructure code, tests and a short write-up of what I learned.
-
-If something here is useful to you, or you see a better way to do it, I'd like to hear about it.
+- Senior Cloud & DevOps Engineer in Toronto, mostly on Azure
+- I design and run cloud infrastructure with Terraform, CI/CD and a lot of automation
+- Lately most of my time goes into AI in ops: agents, AI gateways and LLMOps
+- I learn by building. Most of it used to sit in private repos, so now I'm posting small projects in public every few days
+- Each project ships with real infrastructure code, tests and a short write-up
+- Found something useful, or a better way to do it? I'd like to hear about it
 
 ## Projects
 
