@@ -22,6 +22,7 @@ Lately I've been building small, practical tools that use LLMs inside DevOps wor
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**azure-ai-landing-zone**](https://github.com/EminMustafazade/azure-ai-landing-zone) | Private Azure OpenAI behind an APIM AI gateway: per-team token budgets, chargeback workbook, content filtering and Azure Policy guardrails, deployed and smoke-tested from GitHub Actions with OIDC. | Terraform, APIM, Azure OpenAI, Azure Policy, Azure Monitor |
 | [**ai-terraform-pr-reviewer**](https://github.com/EminMustafazade/ai-terraform-pr-reviewer) | GitHub Action that runs fmt, validate, tflint and checkov on Terraform PRs, then has an LLM write a prioritized risk review with HCL fixes. [See it on a live PR.](https://github.com/EminMustafazade/ai-terraform-pr-reviewer/pull/1) | Terraform, GitHub Actions, Python, Azure OpenAI |
 
 <sub>New project every few days. Pinned repos below are the best place to start.</sub>
