@@ -77,13 +77,6 @@ Lately I've been building small, practical tools that use LLMs inside DevOps wor
 - Backup policy review against RPO/RTO commitments
 - Automating solution deployments and new-user onboarding that were done by hand
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EminMustafazade&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EminMustafazade&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" height="165" alt="Top languages">
-</p>
-
 ---
 
 <p align="center">
