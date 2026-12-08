@@ -43,7 +43,7 @@
     <text class="t mono" x="0" y="5" font-size="13" text-anchor="middle">hub</text>
 
     <g transform="translate(-150 -70)"><rect class="node" x="-34" y="-16" width="68" height="32" rx="7"/><text class="t mono" font-size="12" y="4" text-anchor="middle">aks</text></g>
-    <g transform="translate(-150 70)"><rect class="node" x="-34" y="-16" width="68" height="32" rx="7"/><text class="t mono" font-size="12" y="4" text-anchor="middle">sql</text></g>
+    <g transform="translate(-150 70)"><rect class="node" x="-34" y="-16" width="68" height="32" rx="7"/><text class="t mono" font-size="12" y="4" text-anchor="middle">gitops</text></g>
     <g transform="translate(140 -80)"><rect class="node" x="-34" y="-16" width="68" height="32" rx="7"/><text class="t mono" font-size="12" y="4" text-anchor="middle">openai</text></g>
     <g transform="translate(150 30)"><rect class="node" x="-34" y="-16" width="68" height="32" rx="7"/><text class="t mono" font-size="12" y="4" text-anchor="middle">kv</text></g>
     <g transform="translate(60 105)"><rect class="node" x="-34" y="-16" width="68" height="32" rx="7"/><text class="t mono" font-size="12" y="4" text-anchor="middle">monitor</text></g>
